@@ -37,6 +37,7 @@ async function main() {
         const answer = await ask(messages);
         if (!answer.trim) {
             console.log(`\nAI: I don't know\n`);
+            continue;
         }
         const message: CHAT_MESSAGE = {
             role: "assistant",
